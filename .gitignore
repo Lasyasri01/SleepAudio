@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# OS files
+.DS_Store
+
+# Runtime data
+saved_audio/
+flagged/
+data/user_logs.csv
+
+# Trained models
+models/*.pkl
+models/*.pth
+
+# IDE
+.vscode/
